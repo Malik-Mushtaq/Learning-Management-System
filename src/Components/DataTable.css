@@ -1,0 +1,45 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+label {
+  display: block;
+  margin-bottom: 6px; /* add bottom margin */
+}
+
+input[type="date"] {
+  padding: 8px;
+  margin-top: 2px; /* a little top margin to avoid overlap */
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 20px;
+
+  /* Center content horizontally & vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Give space below the AppBar */
+  margin-top: 150px;
+  
+  /* Allow inner content to scroll if needed */
+  overflow: auto;
+
+  /* Responsive handling */
+  box-sizing: border-box;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .dashboard-main {
+    padding: 10px;
+    padding-top: 20px; /* smaller gap on mobile */
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,124 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Wrapper with background */
+.login-wrapper {
+  background-image: url('../assets/Lmspic.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dark overlay for better readability */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+/* Login/Signup Card */
+.login-box {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: white;
+}
+
+.login-title {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+/* MUI Inputs */
+.login-box input {
+  width: 100% !important;
+  font-size: 1rem;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.login-box .MuiFormControl-root {
+  width: 100% !important;
+  margin-bottom: 20px;
+}
+
+/* Login/Signup Button */
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1976d2;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #1565c0;
+}
+
+/* Toggle Button */
+.toggle-button {
+  margin-top: 15px;
+  background: none;
+  border: none;
+  color: #ffffffcc;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.toggle-button:hover {
+  color: #ffffff;
+}
+  
+/* Make eye icon white */
+.login-box .MuiInputAdornment-root .MuiIconButton-root svg {
+  color: white;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 480px) {
+  .login-box {
+    padding: 30px 20px;
+  }
+
+  .login-title {
+    font-size: 22px;
+  }
+
+
+  
+}
+
+

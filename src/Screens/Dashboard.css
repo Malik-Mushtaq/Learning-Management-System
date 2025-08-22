@@ -1,0 +1,78 @@
+/* Reset */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  box-sizing: border-box;
+}
+.MuiMainOverride {
+  min-height: 100vh !important; /* override MUI defaults */
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+
+.dashboard-main {
+  flex: 1;
+  min-height: 100vh; /* always fill screen height */
+  width: 100%;       /* prevent flex from over-expanding */
+  max-width: 100%;   /* ensure no overflow horizontally */
+  box-sizing: border-box;
+  overflow-x: hidden; /* prevent horizontal scroll bars */
+}
+
+
+/* Main dashboard wrapper */
+.dashboard-container {
+  display: flex;
+  background-color: #f5f5f5; /* optional background */
+}
+
+/* Main content area */
+.dashboard-main {
+  flex: 1;
+  padding: 20px;
+
+  /* Flex layout to center or align items */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Ensure content starts BELOW AppBar */
+  padding-top: 64px; /* default MUI AppBar height on desktop */
+  
+  /* Allow scroll if content is taller than screen */
+  overflow: auto;
+
+  box-sizing: border-box;
+}
+
+/* When a Drawer is collapsed into top menu on mobile */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .toolbar-spacer {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  .toolbar-spacer {
+    display: block;
+    height: 64px; /* standard AppBar height on desktop */
+  }
+}
+
+
+  .dashboard-main {
+    padding: 10px;
+    padding-top: 56px; /* default MUI AppBar height on mobile */
+    align-items: flex-start; /* top align on mobile for natural scroll */
+  }
+}
+
+/* Remove unwanted margins from direct children (like DataGrid containers) */
+.dashboard-main > * {
+  margin: 0 !important;
+}
